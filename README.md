@@ -7,20 +7,23 @@
 </p>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/developer?id=MK.+Games"><b>My games on Google Play</b></a>
+  <a href="https://www.linkedin.com/in/mahmut-kurtulus-35b3a0210/"><b>LinkedIn</b></a>
+  &nbsp;•&nbsp;
+  <a href="https://play.google.com/store/apps/developer?id=MK.+Games"><b>Google Play</b></a>
   &nbsp;•&nbsp;
   <a href="https://github.com/MahmutKurtulus?tab=repositories"><b>Repositories</b></a>
-  &nbsp;•&nbsp;
-  <a href="https://github.com/MahmutKurtulus"><b>GitHub</b></a>
 </p>
 
 ## About me
 
-I'm Mahmut Kurtuluş, a developer with a focus on creating interactive games, mobile applications and AI-powered experiences. I enjoy turning ideas into playable prototypes, and building systems that make games engaging and apps useful.
+I'm Mahmut Kurtuluş, a Computer Engineering graduate and software developer based in Türkiye. My background includes .NET development, enterprise workflows, process automation and mobile game development. I also enjoy exploring data analysis, AI assistants and interactive applications.
 
-- **Game development:** Unity, C#, gameplay systems and mobile games
-- **Mobile development:** Android, Kotlin and Jetpack Compose
-- **Exploring:** AI assistants, 3D animation workflows and data visualization
+## Professional experience
+
+- **Vodafone · Voice Services Delivery Specialist (2022–2023):** Service delivery, activation follow-up and operational coordination.
+- **Etiya · Solution Development (2020–2021):** Contributed to application development and testing for enterprise workflows, data management and process tracking.
+
+**Selected enterprise projects:** I contributed to task management, personal data protection (KVKK) workflows and employee onboarding processes using Bimser CSP/eBA, C#, SQL and TypeScript.
 
 ## Featured games
 
@@ -81,27 +84,25 @@ I'm Mahmut Kurtuluş, a developer with a focus on creating interactive games, mo
   </tr>
 </table>
 
-## More projects & experiments
+## Other projects & learning
 
-| Project | Focus |
-| --- | --- |
-| NumPy practice project | Python and numerical computing |
-| Plotly & Bokeh exercises | Data visualization |
-| Blender animation experiments | 3D animation and automation |
+- **[BlokBulmaca](https://play.google.com/store/apps/details?id=com.MKgames.BlockBulmaca):** A published grid-based mobile puzzle game built with Unity and C#.
+- **Smart Home Automation:** An Arduino-based prototype with sensor integration, voice and mobile control.
+- **Data analysis practice:** Python exercises involving NumPy, Plotly and Bokeh.
 
 [Explore my repositories →](https://github.com/MahmutKurtulus?tab=repositories)
 
 ## Technologies & tools
 
-| Game development | Mobile development | Tools & other interests |
-| --- | --- | --- |
-| `Unity` · `C#` | `Kotlin` · `Jetpack Compose` | `Git` · `GitHub` |
-| `Unity Gaming Services` | `Android Studio` | `Blender` · `Python` |
+| Area | Technologies |
+| --- | --- |
+| Software & databases | C# · .NET · SQL · TypeScript · SQL Server |
+| Enterprise automation | Bimser CSP · eBA · BPM |
+| Game & mobile development | Unity · Android Studio · Kotlin · Jetpack Compose |
+| Data & development tools | Python · NumPy · Plotly · Bokeh · Git · GitHub |
 
-## GitHub activity
+## Education & training
 
-[Browse my repositories and contribution activity →](https://github.com/MahmutKurtulus)
-
-<p align="center">
-  <b>Always building, learning and improving.</b>
-</p>
+- **Dumlupınar University** — B.Sc. in Computer Engineering (2015–2021)
+- **Talentify Lab / Novatech Academy** — Data Analysis Program
+- **BTK Akademi** — Unity Game Development and Software Development training
